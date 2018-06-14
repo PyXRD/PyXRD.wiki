@@ -1,0 +1,2 @@
+There's now a more complete manual available, with a worked out example at the back and information on the calculations in PyXRD. 
+You can download a PDF version [here](http://users.ugent.be/~madumon/pyxrd/Manual.pdf)!
